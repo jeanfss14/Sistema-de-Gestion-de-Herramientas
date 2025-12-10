@@ -1,0 +1,135 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    background-image: url('https://static.vecteezy.com/system/resources/previews/007/072/620/non_2x/professional-men-engineer-worker-skills-quality-maintenance-training-industry-factory-worker-warehouse-workshop-for-factory-operators-mechanical-engineering-team-production-photo.JPG'); /* Cambia esto a la ruta de tu imagen */
+    background-size: cover; /* Asegura que la imagen cubra todo el contenedor */
+    background-position: center; /* Centra la imagen */
+    padding: 20px; /* Espaciado interno */
+    border-radius: 10px; /* Opcional: bordes redondeados */
+    color: white; /* Cambia el color del texto si es necesario */
+}
+
+
+h1 {
+    text-align: center;
+    color: #fae719;
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+#accesoBloqueado {
+    color: white; /* Cambia el color del texto */
+    background-color: rgba(0, 0, 0, 0.7); /* Fondo semitransparente */
+    padding: 20px; /* Espaciado interno */
+    border-radius: 10px; /* Bordes redondeados */
+    text-align: center; /* Centrar el texto */
+}
+
+#accesoBloqueado p {
+    font-size: 18px; /* Cambia el tamaño de la fuente */
+}
+
+#accesoBloqueado button {
+    background-color: #4CAF50; /* Color de fondo del botón */
+    color: white; /* Color del texto del botón */
+    border: none; /* Sin borde */
+    padding: 10px 20px; /* Espaciado interno del botón */
+    cursor: pointer; /* Cambiar el cursor al pasar */
+}
+
+
+button:hover {
+    background-color: #0056b3;
+    transform: translateY(-2px);
+}
+
+input {
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 4px;
+    border: 1px solid #ced4da;
+    width: calc(100% - 22px);
+}
+
+.acciones {
+    display: flex;
+    justify-content: center; /* Centra horizontalmente */
+    gap: 20px; /* Espacio entre los botones */
+    margin-top: 20px; /* Espacio superior opcional */
+}
+
+
+.accion-button {
+    display: flex;
+    flex-direction: column; /* Apila el icono y el texto verticalmente */
+    align-items: center; /* Centra horizontalmente */
+    border: none; /* Opcional: elimina el borde */
+    background-color: #f0f0f0; /* Opcional: color de fondo */
+    padding: 10px; /* Espaciado */
+    cursor: pointer; /* Cambia el cursor al pasar por encima */
+}
+.icono-container {
+    margin-bottom: 5px; /* Espacio entre el icono y el texto */
+}
+
+.icono {
+    width: 100px; /* Ajusta el tamaño según sea necesario */
+    height: 100px;
+    margin-right: 10px; /* Espaciado opcional */
+}
+.accion-button span {
+    color: black; /* Cambia el color del texto a negro */
+    font-weight: bold; /* Opcional: hace el texto más grueso */
+}
+
+
+.bienvenida {
+    color: #FFD700; /* Cambia el color del texto (ejemplo: dorado) */
+    font-size: 24px; /* Ajusta el tamaño de la fuente */
+    text-align: center; /* Centra el texto */
+    margin-bottom: 20px; /* Espacio inferior opcional */
+}
+
+.bienvenida #nombreOperario {
+    font-weight: bold; /* Hace el nombre más grueso */
+    font-size: 26px; /* Tamaño del nombre (puedes ajustar según lo necesites) */
+}
+
+
+.resultado {
+    margin-top: 20px;
+    padding: 15px;
+    border: 4px solid #007bff;
+    border-radius: 4px;
+    background-color: #e9f7ff;
+    font-weight: bold;
+    color: #333;
+}
+
+.oculto {
+    display: none;
+}
+.operario-info {
+    display: flex;
+    flex-direction: column; /* Cambia a columna para apilar verticalmente */
+    align-items: flex-end; /* Alinea al lado derecho */
+    margin-bottom: 20px; /* Espaciado inferior */
+}
+
+.foto-operario {
+    width: 200px; /* Ajusta el tamaño de la foto */
+    height: 200px; /* Mantén proporciones */
+    border-radius: 50%; /* Hace la imagen circular */
+}
+
+#nombreOperario {
+    color: white; /* Cambia el color del texto si es necesario */
+    font-weight: bold; /* Opcional: hace el texto más grueso */
+    text-align: center; /* Centra el texto */
+    margin-top: 10px; /* Espacio entre la foto y el nombre */
+}
